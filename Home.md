@@ -1,0 +1,3 @@
+Welcome to the movie wiki!
+
+Small program to play around in C. Imports a list of movies from a .txt file and displays it in cmd
