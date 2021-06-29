@@ -2,4 +2,4 @@ Welcome to the movie wiki!
 
 Small program to play around in C. Imports a list of movies from a .txt file and displays it in cmd
 
-![Bliss](/movie/Bliss.jpg)
+![Bliss](/KikiC99/movie/Bliss.jpg)
