@@ -2,7 +2,7 @@
 
 ## Installation Guide for Windows 10
 
-### 1. Download and Install the latest version of Java
+## 1. Download and Install the latest version of Java
 
 <https://www.oracle.com/java/technologies/javase-downloads.html>
 
@@ -10,7 +10,7 @@
 
 ![2_Screenshot_Java_Install](https://github.com/KikiC99/movie/blob/main/Screenshots/2_Screenshot_Java_Install.png)
 
-### 2. Download and Install Eclipse
+## 2. Download and Install Eclipse
 
 <https://www.eclipse.org/downloads/>
 
@@ -20,11 +20,11 @@
 
 - point the Eclipse Installer to your Java Installation
 
-#### - point the Eclipse Installer to your Java Installation
+### - point the Eclipse Installer to your Java Installation
 
 ![5_Screenshot_Eclipse_Install](https://github.com/KikiC99/movie/blob/main/Screenshots/5_Screenshot_Eclipse_Install.png)
 
-### 3. Launch Eclipse
+## 3. Launch Eclipse
 
 - if you like, change the workstation directory. Click 'Launch'
 
@@ -34,7 +34,7 @@
 
 ![7_Screenshot_Eclipse_Home](https://github.com/KikiC99/movie/blob/main/Screenshots/7_Screenshot_Eclipse_Home.png)
 
-### 4. Clone jasima Git Repository
+## 4. Clone jasima Git Repository
 
 - before we clone the Git repository, we need to copy the link to the jasima repository
 
