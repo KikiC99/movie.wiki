@@ -26,7 +26,7 @@
 
     ![6_Screenshot_Eclipse_Java](https://github.com/KikiC99/movie/blob/main/Screenshots/6_Screenshot_Eclipse_Java.png)
 
-    - your Eclipse Home screen should looke like this
+    - your Eclipse Home screen should look like this
 
     ![7_Screenshot_Eclipse_Home](https://github.com/KikiC99/movie/blob/main/Screenshots/7_Screenshot_Eclipse_Home.png)
 
