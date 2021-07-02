@@ -16,6 +16,6 @@
 
     ![4_Screenshot_Eclipse_Java_Install](https://github.com/KikiC99/movie/blob/main/Screenshots/4_Screenshot_Eclipse_Java_Install.png)
 
-point the Eclipse Installer to your Java Installation
+  point the Eclipse Installer to your Java Installation
 
     ![5_Screenshot_Eclipse_Install](https://github.com/KikiC99/movie/blob/main/Screenshots/5_Screenshot_Eclipse_Install.png)
