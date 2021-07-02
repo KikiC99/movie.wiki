@@ -1,4 +1,4 @@
-# Home {1}
+# Home
 
 Welcome to the jasima wiki!
 
