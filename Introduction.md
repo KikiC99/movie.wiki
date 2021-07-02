@@ -32,7 +32,7 @@
 
 4. Clone jasima Git Repository
 
-    - before we clone the Git repository, we need to add the link to the jasima repository to the clipboard
+    - before we clone the Git repository, we need to copy the link to the jasima repository
 
     ![10_Screenshot_Jasima_Download](https://github.com/KikiC99/movie/blob/main/Screenshots/10_Screenshot_Jasima_Download.png)
 
