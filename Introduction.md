@@ -1,6 +1,4 @@
-# Introduction
-
-## Installation Guide for Windows 10
+# Installation Guide for Windows 10
 
 ## 1. Download and Install the latest version of Java
 
