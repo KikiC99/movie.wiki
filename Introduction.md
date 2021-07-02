@@ -22,17 +22,17 @@
 
 3. Launch Eclipse
 
-    - if you like, change the workstation directory
+    - if you like, change the workstation directory. Click 'Launch'
 
     ![6_Screenshot_Eclipse_Java](https://github.com/KikiC99/movie/blob/main/Screenshots/6_Screenshot_Eclipse_Java.png)
 
-    - the Eclipse Home screen should looke like this
+    - your Eclipse Home screen should looke like this
 
     ![7_Screenshot_Eclipse_Home](https://github.com/KikiC99/movie/blob/main/Screenshots/7_Screenshot_Eclipse_Home.png)
 
 4. Clone jasima Git Repository
 
-    - before we clone the Git repository, we need to add the jasima Git Link to the clipboard
+    - before we clone the Git repository, we need to add the link to the jasima repository to the clipboard
 
     ![10_Screenshot_Jasima_Download](https://github.com/KikiC99/movie/blob/main/Screenshots/10_Screenshot_Jasima_Download.png)
 
@@ -44,14 +44,14 @@
 
     ![9_Screenshot_Eclipse_Git](https://github.com/KikiC99/movie/blob/main/Screenshots/9_Screenshot_Eclipse_Git.png)
 
-    - Eclipse now automatically adds the Location from the clipboard. Press 'next'
+    - Eclipse now automatically adds the Location from the clipboard. Click 'next'
 
     ![11_Screenshot_Eclipse_Jasima_Git](https://github.com/KikiC99/movie/blob/main/Screenshots/11_Screenshot_Eclipse_Jasima_Git.png)
 
-    - nothing needs to be changed here. Press 'next'
+    - nothing needs to be changed here. Click 'next'
 
     ![12_Screenshot_Eclipse_Jasima_Git_2](https://github.com/KikiC99/movie/blob/main/Screenshots/12_Screenshot_Eclipse_Jasima_Git_2.png)
 
-    - if you like, change the 'Directory'. Change the 'Initial branch' from 'master' to 'develop'. Press 'finish'
+    - if you like, change the 'Directory'. Change the 'Initial branch' from 'master' to 'develop'. Click 'finish'
 
     ![13_Screenshot_Eclipse_Jasima_Git_3](https://github.com/KikiC99/movie/blob/main/Screenshots/13_Screenshot_Eclipse_Jasima_Git_3.png)
