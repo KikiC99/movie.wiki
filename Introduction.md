@@ -38,10 +38,18 @@
 
     ![8_Screenshot_Eclipse_Perspective](https://github.com/KikiC99/movie/blob/main/Screenshots/8_Screenshot_Eclipse_Perspective.png)
 
-    - once the Git perspective has been added, open the "clone a Git respository" option on the left 
+    - once the Git perspective has been added, open the 'clone a Git respository' option on the left 
 
     ![9_Screenshot_Eclipse_Git](https://github.com/KikiC99/movie/blob/main/Screenshots/9_Screenshot_Eclipse_Git.png)
 
-    - Eclipse now automatically adds the Location from the clipboard
+    - Eclipse now automatically adds the Location from the clipboard. Press 'next'
 
     ![11_Screenshot_Eclipse_Jasima_Git](https://github.com/KikiC99/movie/blob/main/Screenshots/11_Screenshot_Eclipse_Jasima_Git.png)
+
+    - nothing needs to be changed here. Press 'next'
+
+    ![12_Screenshot_Eclipse_Jasima_Git_2](https://github.com/KikiC99/movie/blob/main/Screenshots/12_Screenshot_Eclipse_Jasima_Git_2.png)
+
+    - if you like, change the 'Directory'. Change the 'Initial branch' from 'master' to 'develop'. Press 'finish'
+
+    ![13_Screenshot_Eclipse_Jasima_Git_3](https://github.com/KikiC99/movie/blob/main/Screenshots/13_Screenshot_Eclipse_Jasima_Git_3.png)
