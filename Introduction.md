@@ -19,3 +19,29 @@
     - point the Eclipse Installer to your Java Installation
 
     ![5_Screenshot_Eclipse_Install](https://github.com/KikiC99/movie/blob/main/Screenshots/5_Screenshot_Eclipse_Install.png)
+
+3. Launch Eclipse
+
+    ![6_Screenshot_Eclipse_Java](https://github.com/KikiC99/movie/blob/main/Screenshots/6_Screenshot_Eclipse_Java.png)
+
+    - Eclipse Home screen should looke like this
+
+    ![7_Screenshot_Eclipse_Home](https://github.com/KikiC99/movie/blob/main/Screenshots/7_Screenshot_Eclipse_Home.png)
+
+4. Clone jasima Git Repository
+
+    - before we clone the Git repository, we need to add the jasima Git Link to the clipboard
+
+    ![10_Screenshot_Jasima_Download](https://github.com/KikiC99/movie/blob/main/Screenshots/10_Screenshot_Jasima_Download.png)
+
+    - now open the Git perspective in the top right corner
+
+    ![8_Screenshot_Eclipse_Perspective](https://github.com/KikiC99/movie/blob/main/Screenshots/8_Screenshot_Eclipse_Perspective.png)
+
+    - once the Git perspective has been added, open the "clone a Git respository" option on the left 
+
+    ![9_Screenshot_Eclipse_Git](https://github.com/KikiC99/movie/blob/main/Screenshots/9_Screenshot_Eclipse_Git.png)
+
+    - Eclipse now automatically adds the Location from the clipboard
+
+    ![11_Screenshot_Eclipse_Jasima_Git](https://github.com/KikiC99/movie/blob/main/Screenshots/11_Screenshot_Eclipse_Jasima_Git.png)
