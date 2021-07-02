@@ -1,3 +1,3 @@
-- Home
+- [Home](https://github.com/KikiC99/movie/wiki/home)
 - Introduction
 - Examples
