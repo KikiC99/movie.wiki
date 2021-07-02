@@ -22,6 +22,8 @@
 
 3. Launch Eclipse
 
+    - if you like, change the workstation directory
+
     ![6_Screenshot_Eclipse_Java](https://github.com/KikiC99/movie/blob/main/Screenshots/6_Screenshot_Eclipse_Java.png)
 
     - the Eclipse Home screen should looke like this
