@@ -62,6 +62,8 @@
 
     open the drop-down menu on the top left and select 'Java Project'
 
+    
+
     name your new project, e.g. 'Test' and click 'Next'
 
     under 'Projects' select 'Classpath' and click 'Add' on the right. In the new window click on the box corresponding to 'jasima' and click 'OK'
