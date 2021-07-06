@@ -82,7 +82,7 @@
 
     ![27_Screenshot_Eclipse_Project_Home](https://github.com/KikiC99/movie/blob/main/Screenshots/27_Screenshot_Eclipse_Project_Home_Gimp.png)
 
-    open your new project on the right and right-click on 'src'. Under 'New' select 'Class'
+    open your new project on the left and right-click on 'src'. Under 'New' select 'Class'
 
     ![28_Screenshot_Eclipse_New_Class](https://github.com/KikiC99/movie/blob/main/Screenshots/28_Screenshot_Eclipse_New_Class_Gimp.png)
 
