@@ -76,9 +76,9 @@
     >
     > public class Test {
     >
-    >   public static void main(String[] args) {
-    >   DynamicShopExperiment e = new DynamicShopExperiment();
-    >   e.setNumMachines(1);
+    >     public static void main(String[] args) {
+    >         DynamicShopExperiment e = new DynamicShopExperiment();
+    >         e.setNumMachines(1);
     >
     >   e.runExperiment();
     >   e.printResults();
