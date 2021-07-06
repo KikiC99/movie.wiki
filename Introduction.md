@@ -56,7 +56,9 @@
 
     ![13_Screenshot_Eclipse_Destination_Gimp](https://github.com/KikiC99/movie/blob/main/Screenshots/13_Screenshot_Eclipse_Destination_Gimp.png)
 
-5. Starting a new Project
+5. Importing jasima Git Project
+
+6. Starting a new Project
 
     open the drop-down menu on the top left and select 'Java Project'
 
