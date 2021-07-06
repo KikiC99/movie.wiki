@@ -52,7 +52,7 @@
 
     ![12_Screenshot_Eclipse_Branch_Gimp](https://github.com/KikiC99/movie/blob/main/Screenshots/12_Screenshot_Eclipse_Branch_Gimp.png)
 
-    if you like, change the 'Directory'. Change the 'Initial branch' from 'master' to 'develop'. Click 'finish'
+    if you like, change the 'Directory'. Change the 'Initial branch' from 'master' to 'develop'. Click 'Finish'
 
     ![13_Screenshot_Eclipse_Destination_Gimp](https://github.com/KikiC99/movie/blob/main/Screenshots/13_Screenshot_Eclipse_Destination_Gimp.png)
 
