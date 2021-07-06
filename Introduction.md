@@ -38,7 +38,7 @@
 
     now open the Git perspective in the top right corner
 
-    ![9_Screenshot_Eclipse_Perspective_Gimp](https://github.com/KikiC99/movie/blob/main/Screenshots/9_Screenshot_Eclipse_Perspective_Gimp.png)
+    ![9_Screenshot_Eclipse_Perspective_Gimp](https://github.com/KikiC99/movie/blob/main/Screenshots/9_Screenshot_Eclipse_Perspective_Gimp_1.png)
 
     once the Git perspective has been added, open the 'clone a Git respository' option on the left
 
