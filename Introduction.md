@@ -62,11 +62,15 @@
 
     open the drop-down menu on the top left and select 'Java Project'
 
-    
+    ![22_Screenshot_Eclipse_New_Project_Gimp](https://github.com/KikiC99/movie/blob/main/Screenshots/22_Screenshot_Eclipse_New_Project_Gimp.png)
 
     name your new project, e.g. 'Test' and click 'Next'
 
+    ![23_Screenshot_Eclipse_Project_Name_Gimp](https://github.com/KikiC99/movie/blob/main/Screenshots/23_Screenshot_Eclipse_Project_Name_Gimp.png)
+
     under 'Projects' select 'Classpath' and click 'Add' on the right. In the new window click on the box corresponding to 'jasima' and click 'OK'
+
+    ![24_Screenshot_Eclipse_Project_Classpath](https://github.com/KikiC99/movie/blob/main/Screenshots/24_Screenshot_Eclipse_Project_Classpath_Gimp.png)
 
     your classpath should look like this. Finally click 'Finish' to create your new 'jasima' project
 
