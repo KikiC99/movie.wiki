@@ -72,18 +72,17 @@
 
     copy the following code into your new class:
 
-    > import jasima.shopSim.models.dynamicShop.DynamicShopExperiment;
-    >
-    > public class Test {
-    >
-    >     public static void main(String[] args) {
-    >         DynamicShopExperiment e = new DynamicShopExperiment();
-    >         e.setNumMachines(1);
-    >
-    >   e.runExperiment();
-    >   e.printResults();
-    >   }
-    >
-    > }
+        import jasima.shopSim.models.dynamicShop.DynamicShopExperiment;
+
+        public class Test {
+
+          public static void main(String[] args) {
+            DynamicShopExperiment e = new DynamicShopExperiment();
+            e.setNumMachines(1);
+
+            e.runExperiment();
+            e.printResults();
+          }
+        }
 
     > Note: if Eclipse compains about the missing variable JAVA_HOME, add it to your Windows User variables, pointing to the java folder
