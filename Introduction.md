@@ -78,6 +78,18 @@
 
     ![18_Screenshot_Eclipse_Import_Select](https://github.com/KikiC99/movie/blob/main/Screenshots/18_Screenshot_Eclipse_Import_Select_Gimp.png)
 
+    nothing needs to be changed here. Click 'Next'
+
+    ![19_Screenshot_Eclipse_Import_Wizard](https://github.com/KikiC99/movie/blob/main/Screenshots/19_Screenshot_Eclipse_Import_Wizard_Gimp.png)
+
+    the 'jasima' folder should already be selected. Click 'finish'
+
+    ![20_Screenshot_Eclipse_Import_Project](https://github.com/KikiC99/movie/blob/main/Screenshots/20_Screenshot_Eclipse_Import_Project_Gimp.png)
+
+    your Eclipse Home screen should now look like this
+
+    ![21_Screenshot_Eclipse_Jasima_Home](https://github.com/KikiC99/movie/blob/main/Screenshots/21_Screenshot_Eclipse_Jasima_Home_Gimp.png)
+
 6. Starting a new Project
 
     open the drop-down menu on the top left and select 'Java Project'
