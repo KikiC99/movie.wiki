@@ -74,7 +74,17 @@
 
     your classpath should look like this. Finally click 'Finish' to create your new 'jasima' project
 
+    ![25_Screenshot_Eclipse_Project_Finish](https://github.com/KikiC99/movie/blob/main/Screenshots/25_Screenshot_Eclipse_Project_Finish_Gimp.png)
+
+    ![26_Screenshot_Eclipse_Project_Module](https://github.com/KikiC99/movie/blob/main/Screenshots/26_Screenshot_Eclipse_Project_Module_Gimp.png)
+
+    your Eclipse Home screen should now look like this
+
+    ![27_Screenshot_Eclipse_Project_Home](https://github.com/KikiC99/movie/blob/main/Screenshots/27_Screenshot_Eclipse_Project_Home_Gimp.png)
+
     open your new project on the right and right-click on 'src'. Under 'New' select 'Class'
+
+    ![28_Screenshot_Eclipse_New_Class](https://github.com/KikiC99/movie/blob/main/Screenshots/28_Screenshot_Eclipse_New_Class_Gimp.png)
 
     once again name your class, e.g. 'Test' and click 'Finish' to create it
 
