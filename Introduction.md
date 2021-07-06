@@ -56,7 +56,27 @@
 
     ![13_Screenshot_Eclipse_Destination_Gimp](https://github.com/KikiC99/movie/blob/main/Screenshots/13_Screenshot_Eclipse_Destination_Gimp.png)
 
+    your Eclipse Home screen should now look like this
+
+    ![14_Screenshot_Eclipse_Git_Home](https://github.com/KikiC99/movie/blob/main/Screenshots/14_Screenshot_Eclipse_Git_Home_Gimp.png)
+
 5. Importing jasima Git Project
+
+    open the drop-down menu 'File' on the top left and select 'Import...'
+
+    ![15_Screenshot_Eclipse_Import](https://github.com/KikiC99/movie/blob/main/Screenshots/15_Screenshot_Eclipse_Import_Gimp.png)
+
+    select 'Projects from Git' and click 'Next'
+
+    ![16_Screenshot_Eclipse_Import_Git](https://github.com/KikiC99/movie/blob/main/Screenshots/16_Screenshot_Eclipse_Import_Git_Gimp.png)
+
+    select 'Existing local repository' and click 'Next'
+
+    ![17_Screenshot_Eclipse_Import_Source](https://github.com/KikiC99/movie/blob/main/Screenshots/17_Screenshot_Eclipse_Import_Source_Gimp.png)
+
+    select 'jasima-simcore [develop]' and click 'Next'
+
+    ![18_Screenshot_Eclipse_Import_Select](https://github.com/KikiC99/movie/blob/main/Screenshots/18_Screenshot_Eclipse_Import_Select_Gimp.png)
 
 6. Starting a new Project
 
