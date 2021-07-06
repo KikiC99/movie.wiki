@@ -55,3 +55,35 @@
     if you like, change the 'Directory'. Change the 'Initial branch' from 'master' to 'develop'. Click 'finish'
 
     ![13_Screenshot_Eclipse_Destination_Gimp](https://github.com/KikiC99/movie/blob/main/Screenshots/13_Screenshot_Eclipse_Destination_Gimp.png)
+
+5. Starting a new Project
+
+    open the drop-down menu on the top left and select 'Java Project'
+
+    name your new project, e.g. 'Test' and click 'next'
+
+    under 'Projects' select 'Classpath' and click 'Add' on the right. In the new window click on the box corresponding to 'jasima' and click 'OK'
+
+    your classpath should look like this. Finally click 'Finish' to create your new 'jasima' project
+
+    open your new project on the right and right-click on 'src'. Under 'New' select 'Class'
+
+    once again name your class, e.g. 'Test' and click 'Finish' to create it
+
+    copy the following code into your new class:
+
+    > import jasima.shopSim.models.dynamicShop.DynamicShopExperiment;
+    >
+    > public class Test {
+    >
+    >   public static void main(String[] args) {
+    >   DynamicShopExperiment e = new DynamicShopExperiment();
+    >   e.setNumMachines(1);
+    >
+    >   e.runExperiment();
+    >   e.printResults();
+    >   }
+    >
+    > }
+
+    > Note: if Eclipse compains about the missing variable JAVA_HOME, add it to your Windows User variables, pointing to the java folder
