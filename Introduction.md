@@ -88,6 +88,8 @@
 
     once again name your class, e.g. 'Test' and click 'Finish' to create it
 
+    ![29_Screenshot_Eclipse_Class_Name](https://github.com/KikiC99/movie/blob/main/Screenshots/29_Screenshot_Eclipse_Class_Name_Gimp.png)
+
     copy the following code into your new class:
 
         import jasima.shopSim.models.dynamicShop.DynamicShopExperiment;
@@ -104,6 +106,18 @@
 
         }
 
+    your class should then look like this
+
+    ![30_Screenshot_Eclipse_Class_Code](https://github.com/KikiC99/movie/blob/main/Screenshots/30_Screenshot_Eclipse_Class_Code_Gimp.png)
+
     finally right-click the class and under 'Run As' select '1 Java Application'. The results of your experiment should show up in the console
+
+    ![31_Screenshot_Eclipse_Class_Run](https://github.com/KikiC99/movie/blob/main/Screenshots/31_Screenshot_Eclipse_Class_Run_Gimp.png)
+
+    ![32_Screenshot_Eclipse_Class_Save](https://github.com/KikiC99/movie/blob/main/Screenshots/32_Screenshot_Eclipse_Class_Save_Gimp.png)
+
+    the results of the experiment will be displayed in the console
+
+    ![33_Screenshot_Eclipse_Console](https://github.com/KikiC99/movie/blob/main/Screenshots/33_Screenshot_Eclipse_Console_Gimp.png)
 
     > Note: if Eclipse compains about the missing variable JAVA_HOME, add it to your Windows User variables, pointing to the java folder
