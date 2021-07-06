@@ -110,7 +110,7 @@
 
     ![30_Screenshot_Eclipse_Class_Code](https://github.com/KikiC99/movie/blob/main/Screenshots/30_Screenshot_Eclipse_Class_Code_Gimp.png)
 
-    finally right-click on the class and under 'Run As' select '1 Java Application'. The results of your experiment should show up in the console
+    finally right-click on the class and under 'Run As' select '1 Java Application'
 
     ![31_Screenshot_Eclipse_Class_Run](https://github.com/KikiC99/movie/blob/main/Screenshots/31_Screenshot_Eclipse_Class_Run_Gimp.png)
 
