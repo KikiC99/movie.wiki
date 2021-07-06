@@ -86,4 +86,6 @@
 
         }
 
+    finally right-click the class and under 'Run As' select '1 Java Application'. The results of your experiment should show up in the console
+
     > Note: if Eclipse compains about the missing variable JAVA_HOME, add it to your Windows User variables, pointing to the java folder
